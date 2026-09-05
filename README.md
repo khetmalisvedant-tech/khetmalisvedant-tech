@@ -20,11 +20,12 @@
 ```yaml
 name: Vedant S. Khetmalis
 role: Full-Stack Engineer & AI Developer
-year: 2nd Year, CSE/IT
+year: 2nd Year, CSE/Data Science
 college: NxtWave Institute of Advanced Technology (NIAT), Pune
 strengths: [Mathematics, Critical Thinking, Team Leadership, DSA, DAA]
 leadership: "Led team to ET Hackathon Semifinals"
 status: "Mostly private repos so far — now shipping in the open"
+portfolio: "ved-kportfolio.netlify.app/"
 ```
 
 - 🧠 Strong foundation in **Mathematics, Data Structures & Algorithms, and Design & Analysis of Algorithms**
