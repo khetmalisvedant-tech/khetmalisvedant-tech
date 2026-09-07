@@ -11,6 +11,11 @@
 <a href="https://github.com/khetmalisvedant-tech/PersonalPortfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="mailto:ninjarusher1411@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=khetmalisvedant-tech&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/khetmalisvedant-tech?style=flat-square&color=8B5CF6&label=Followers)
+
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
@@ -20,17 +25,19 @@
 ```yaml
 name: Vedant S. Khetmalis
 role: Full-Stack Engineer & AI Developer
-year: 2nd Year, CSE/Data Science
+year: 2nd Year, CSE / Data Science
 college: NxtWave Institute of Advanced Technology (NIAT), Pune
 strengths: [Mathematics, Critical Thinking, Team Leadership, DSA, DAA]
-leadership: "Led team to ET Hackathon Semifinals"
+leadership: "Led team to ET Hackathon Semifinals · Murf AI Hackathon Team Lead"
+current_focus: "Algorithmic trading systems, multi-agent AI, automation platforms"
 status: "Mostly private repos so far — now shipping in the open"
-portfolio: "ved-kportfolio.netlify.app/"
+portfolio: "ved-kportfolio.netlify.app"
 ```
 
 - 🧠 Strong foundation in **Mathematics, Data Structures & Algorithms, and Design & Analysis of Algorithms**
 - 🧩 Approach problems with **critical thinking first, code second**
 - 🫱 **Team leader** across multiple hackathons — took my team to the **ET Hackathon semifinals**
+- ⚙️ Building **algorithmic trading platforms**, **message automation systems**, and **multi-agent AI tools**
 - 🔒 Most of my work has lived in **private repos** — actively transitioning to build in public and contribute to open source
 - 🎓 2nd-year student at **NIAT, Pune**
 
@@ -42,23 +49,37 @@ portfolio: "ved-kportfolio.netlify.app/"
 <img src="https://skillicons.dev/icons?i=py,cpp,js,react,nodejs,vite,mongodb,mysql,docker,cloudflare,railway,git,github,vscode&perline=7"/>
 </p>
 
-<div align="center">
+<table align="center">
+<tr>
+<td valign="top" width="33%">
 
+**Languages**
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+</td>
+<td valign="top" width="33%">
+
+**Frameworks & Runtime**
+![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+</td>
+<td valign="top" width="33%">
+
+**Infra & Tools**
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Railway](https://img.shields.io/badge/-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-![DSA](https://img.shields.io/badge/-DSA-000000?style=flat-square&logo=leetcode&logoColor=white)
 
-</div>
+</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
@@ -90,6 +111,24 @@ portfolio: "ved-kportfolio.netlify.app/"
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
+### 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=khetmalisvedant-tech&theme=tokyonight&no-frame=true&row=1&column=7"/>
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+
+### 🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/khetmalisvedant-tech/khetmalisvedant-tech/output/github-contribution-grid-snake-dark.svg"/>
+</div>
+
+> To enable this: create a repo named exactly `khetmalisvedant-tech` (matches your username), add this README to it, then add a GitHub Action using `Platane/snk` to auto-generate the snake SVG on push.
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+
 ### 🏆 Highlights
 
 - 🥈 **ET Hackathon** — Led team to the **Semifinals**
@@ -100,7 +139,9 @@ portfolio: "ved-kportfolio.netlify.app/"
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=khetmalisvedant-tech&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS)
+### 💬 Random Dev Quote
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=120&section=footer"/>
 
