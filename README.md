@@ -123,8 +123,8 @@ portfolio: "ved-kportfolio.netlify.app"
 <div align="center">
 
 ### 💬 Random Dev Quote
-**
-If working then don't touch it** - Dev
+
+**If working then don't touch it** - Dev
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=120&section=footer"/>
 
