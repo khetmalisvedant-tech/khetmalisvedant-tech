@@ -111,23 +111,6 @@ portfolio: "ved-kportfolio.netlify.app"
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=khetmalisvedant-tech&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-### 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/khetmalisvedant-tech/khetmalisvedant-tech/output/github-contribution-grid-snake-dark.svg"/>
-</div>
-
-> To enable this: create a repo named exactly `khetmalisvedant-tech` (matches your username), add this README to it, then add a GitHub Action using `Platane/snk` to auto-generate the snake SVG on push.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ### 🏆 Highlights
 
