@@ -123,8 +123,8 @@ portfolio: "ved-kportfolio.netlify.app"
 <div align="center">
 
 ### 💬 Random Dev Quote
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark&quote=First%2C%20understand%20the%20problem.%20Then%2C%20write%20the%20code.&author=Developer)
+**
+If working then don't touch it** - Dev
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=120&section=footer"/>
 
